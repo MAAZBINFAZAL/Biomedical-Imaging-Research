@@ -28,7 +28,7 @@ The KiTS19 analysis measures kidney tissue (label 1) excluding tumor tissue. The
 
 1. Supply [KiTS19](https://github.com/neheller/kits19) cases in separate development and test folders. Each case directory should contain imaging and segmentation NIfTI files.
 2. In MATLAB with Image Processing Toolbox, run `KidneyIntensity60` and select the two folders. Run `KidneyBoundary60` and select the resulting `KidneyIntensityResults` directory.
-3. For the network, open the development notebook in Colab. Follow its storage instructions and model attribution notes. The reported metrics come from the December 14 report. The notebook has not been independently matched to the training run.
+3. For the network, open the linked notebook in Colab. Follow its storage instructions and model attribution notes. The comparison chart and tables use the December 14 analysis. The linked report is the final submission. The notebook has not been independently matched to the training run.
 
 ## Myocardial infarct quantification
 
